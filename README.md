@@ -1,5 +1,7 @@
 # QQ_BGA
 
+Video link / 视频链接：https://www.bilibili.com/video/BV1D1ULzqEZ9/
+
 GPU-accelerated procedural BGA (Background Animation) construction project for **"QQ"** by **BEMANI Sound Team "PHQUASE & ZAQUVA"** (*SOUND VOLTEX EXCEED GEAR* / *jubeat beyond the Ave.*, `199.0 BPM`, `02:06.11`).
 
 基于 **Python + ModernGL (OpenGL 3.3 Core) + SciPy DSP + Pillow + FFmpeg** 构建的高速冷色调赛博朋克粒子 BGA 渲染工程。
