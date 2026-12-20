@@ -1,0 +1,30 @@
+# Audio and video media (never commit copyrighted music or rendered videos)
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+
+# Generated outputs and intermediate caches
+output/
+*.npz
+*.npy
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
